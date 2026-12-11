@@ -1101,7 +1101,7 @@
       "year": null
     },
     {
-      "amount": "19950",
+      "amount": "21210",
       "category": "search",
       "code": "se-pat-pct-8",
       "condition": null,
@@ -1161,7 +1161,7 @@
       "year": null
     },
     {
-      "amount": "19950",
+      "amount": "21210",
       "category": "examination",
       "code": "se-pat-pct-12",
       "condition": null,
@@ -1176,7 +1176,7 @@
       "year": null
     },
     {
-      "amount": "19950",
+      "amount": "21210",
       "category": "search",
       "code": "se-pat-pct-14",
       "condition": null,
@@ -1700,7 +1700,7 @@
   "refresh_attempted_at": null,
   "refresh_error": null,
   "refresh_outcome": "not_requested",
-  "retrieved_at": "2026-10-14",
+  "retrieved_at": "2026-12-11",
   "right": "patent",
   "schedule_status": "unknown",
   "source_checked_at": null,

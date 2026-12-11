@@ -366,7 +366,7 @@
       "code": "tr-tm-02.01.30",
       "condition": null,
       "currency": "TRY",
-      "label": "Marka \u0130ptal \u00dccreti",
+      "label": "Marka \u0130ptal Talebi \u00dccreti",
       "notes": null,
       "rights": [
         "trademark"
@@ -480,7 +480,7 @@
   "refresh_attempted_at": null,
   "refresh_error": null,
   "refresh_outcome": "not_requested",
-  "retrieved_at": "2026-10-14",
+  "retrieved_at": "2026-12-11",
   "right": "trademark",
   "schedule_status": "unknown",
   "source_checked_at": null,
