@@ -181,21 +181,6 @@
       "year": null
     },
     {
-      "amount": "200",
-      "category": "transfer",
-      "code": "D-062",
-      "condition": null,
-      "currency": "EUR",
-      "label": "Fee for the registration of a licence or another right for a registered EU design (Article 37(1) and (2) EUDR) or an application for an EU design (Article 37(1) and (2) EUDR: (a) grant of a licence; (b) transfer of a licence; (c) creation of a right in rem; (d) transfer of a right in rem; (e) levy of execution",
-      "notes": null,
-      "rights": [
-        "design"
-      ],
-      "source_url": "https://www.euipo.europa.eu/en/designs/before-applying/fees-payable-direct-to-the-euipo",
-      "tier": "none",
-      "year": null
-    },
-    {
       "amount": "100",
       "category": "other",
       "code": "D-080",
@@ -225,7 +210,7 @@
   "refresh_attempted_at": null,
   "refresh_error": null,
   "refresh_outcome": "not_requested",
-  "retrieved_at": "2026-10-14",
+  "retrieved_at": "2026-12-19",
   "right": "design",
   "schedule_status": "unknown",
   "source_checked_at": null,
