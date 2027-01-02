@@ -6,13 +6,13 @@
   "effective_date": "2026-01-01",
   "fees": [
     {
-      "amount": "620",
+      "amount": "790.00",
       "category": "filing",
       "code": "tr-pat-01.01.01",
       "condition": null,
       "currency": "TRY",
-      "label": "Patent Ba\u015fvuru \u00dccreti",
-      "notes": "base TRY 81.42; VAT TRY 16.28; stamp TRY 522.3",
+      "label": "Patent Ba\u015fvuru \u00dccreti (01.01.67 say\u0131l\u0131 sat\u0131r haricindeki ba\u015fvurular i\u00e7in)",
+      "notes": "base TRY 667.60; VAT TRY 102.00; stamp TRY 20.40",
       "rights": [
         "patent"
       ],
@@ -21,13 +21,13 @@
       "year": null
     },
     {
-      "amount": "1000",
+      "amount": "1270.00",
       "category": "other",
       "code": "tr-pat-01.01.02",
       "condition": null,
       "currency": "TRY",
       "label": "R\u00fc\u00e7han Hakk\u0131 Talebi \u00dccreti (Her Bir R\u00fc\u00e7han \u0130\u00e7in)",
-      "notes": "base TRY 398.08; VAT TRY 79.62; stamp TRY 522.3",
+      "notes": "base TRY 667.60; VAT TRY 502.00; stamp TRY 100.40",
       "rights": [
         "patent"
       ],
@@ -36,13 +36,13 @@
       "year": null
     },
     {
-      "amount": "10800",
+      "amount": "13800.00",
       "category": "publication",
       "code": "tr-pat-01.01.03",
       "condition": null,
       "currency": "TRY",
       "label": "Avrupa Patentinin \u0130tiraz veya K\u0131s\u0131tlama \u0130\u015flemi Sonucu De\u011fi\u015fen Fasik\u00fcl Yay\u0131m \u00dccreti",
-      "notes": "base TRY 9000; VAT TRY 1800",
+      "notes": "VAT TRY 11500.00; stamp TRY 2300.00",
       "rights": [
         "patent"
       ],
@@ -51,13 +51,13 @@
       "year": null
     },
     {
-      "amount": "8190",
+      "amount": "10460.00",
       "category": "filing",
       "code": "tr-pat-01.01.04",
       "condition": null,
       "currency": "TRY",
       "label": "Avrupa Patent Ba\u015fvurusunun veya Avrupa Patentinin D\u00fczeltilmi\u015f T\u00fcrk\u00e7e \u00c7evirisinin Yay\u0131m \u00dccreti",
-      "notes": "base TRY 6825; VAT TRY 1365",
+      "notes": "VAT TRY 8716.67; stamp TRY 1743.33",
       "rights": [
         "patent"
       ],
@@ -66,13 +66,13 @@
       "year": null
     },
     {
-      "amount": "790",
+      "amount": "1000.00",
       "category": "extension",
       "code": "tr-pat-01.01.06",
       "condition": null,
       "currency": "TRY",
       "label": "Ek S\u00fcre Talebi \u00dccreti",
-      "notes": "base TRY 658.33; VAT TRY 131.67",
+      "notes": "VAT TRY 833.33; stamp TRY 166.67",
       "rights": [
         "patent"
       ],
@@ -81,13 +81,13 @@
       "year": null
     },
     {
-      "amount": "3330",
+      "amount": "4250.00",
       "category": "other",
       "code": "tr-pat-01.01.07",
       "condition": null,
       "currency": "TRY",
       "label": "R\u00fc\u00e7han Hakk\u0131 Belgesi D\u00fczenleme \u00dccreti",
-      "notes": "base TRY 254.75; VAT TRY 50.95; stamp TRY 3024.3",
+      "notes": "base TRY 3865.90; VAT TRY 320.08; stamp TRY 64.02",
       "rights": [
         "patent"
       ],
@@ -96,13 +96,13 @@
       "year": null
     },
     {
-      "amount": "3800",
+      "amount": "4850.00",
       "category": "grant",
       "code": "tr-pat-01.01.08",
       "condition": null,
       "currency": "TRY",
       "label": "Patent Belgesi D\u00fczenleme \u00dccreti",
-      "notes": "base TRY 969.33; VAT TRY 193.87; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 1232.83; stamp TRY 246.57",
       "rights": [
         "patent"
       ],
@@ -111,13 +111,13 @@
       "year": null
     },
     {
-      "amount": "3800",
+      "amount": "4850.00",
       "category": "grant",
       "code": "tr-pat-01.01.09",
       "condition": null,
       "currency": "TRY",
       "label": "Ek Patent Belgesi D\u00fczenleme \u00dccreti",
-      "notes": "base TRY 969.33; VAT TRY 193.87; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 1232.83; stamp TRY 246.57",
       "rights": [
         "patent"
       ],
@@ -126,13 +126,13 @@
       "year": null
     },
     {
-      "amount": "5520",
+      "amount": "7050.00",
       "category": "publication",
       "code": "tr-pat-01.01.10",
       "condition": null,
       "currency": "TRY",
       "label": "Devir \u0130\u015flemi Kay\u0131t ve Yay\u0131m \u00dccreti",
-      "notes": "base TRY 2402.67; VAT TRY 480.53; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 3066.17; stamp TRY 613.23",
       "rights": [
         "patent"
       ],
@@ -141,13 +141,13 @@
       "year": null
     },
     {
-      "amount": "3150",
+      "amount": "4020.00",
       "category": "publication",
       "code": "tr-pat-01.01.11",
       "condition": null,
       "currency": "TRY",
       "label": "Lisans \u0130\u015flemi Kay\u0131t ve Yay\u0131m \u00dccreti",
-      "notes": "base TRY 104.75; VAT TRY 20.95; stamp TRY 3024.3",
+      "notes": "base TRY 3865.90; VAT TRY 128.42; stamp TRY 25.68",
       "rights": [
         "patent"
       ],
@@ -156,13 +156,13 @@
       "year": null
     },
     {
-      "amount": "4360",
+      "amount": "5570.00",
       "category": "publication",
       "code": "tr-pat-01.01.12",
       "condition": null,
       "currency": "TRY",
       "label": "Birle\u015fme B\u00f6l\u00fcnme veya Ayni Sermaye Koyma Borcu Gibi Yap\u0131sal De\u011fi\u015fikliklere \u0130li\u015fkin \u0130\u015flemi Kay\u0131t ve Yay\u0131m \u00dccreti",
-      "notes": "base TRY 3633.33; VAT TRY 726.67",
+      "notes": "VAT TRY 4641.67; stamp TRY 928.33",
       "rights": [
         "patent"
       ],
@@ -171,13 +171,13 @@
       "year": null
     },
     {
-      "amount": "230",
+      "amount": "290.00",
       "category": "publication",
       "code": "tr-pat-01.01.13",
       "condition": null,
       "currency": "TRY",
       "label": "Lisans Verme Teklifi Kay\u0131t ve Yay\u0131m \u00dccreti",
-      "notes": "base TRY 191.67; VAT TRY 38.33",
+      "notes": "VAT TRY 241.67; stamp TRY 48.33",
       "rights": [
         "patent"
       ],
@@ -186,13 +186,13 @@
       "year": null
     },
     {
-      "amount": "5520",
+      "amount": "7050.00",
       "category": "publication",
       "code": "tr-pat-01.01.14",
       "condition": null,
       "currency": "TRY",
       "label": "Miras Yoluyla \u0130ntikal \u0130\u015flemi Kay\u0131t ve Yay\u0131m \u00dccreti",
-      "notes": "base TRY 2402.67; VAT TRY 480.53; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 3066.17; stamp TRY 613.23",
       "rights": [
         "patent"
       ],
@@ -201,13 +201,13 @@
       "year": null
     },
     {
-      "amount": "5520",
+      "amount": "7050.00",
       "category": "publication",
       "code": "tr-pat-01.01.15",
       "condition": null,
       "currency": "TRY",
       "label": "Rehin/Teminat \u0130\u015flemi Kay\u0131t ve Yay\u0131m \u00dccreti",
-      "notes": "base TRY 2402.67; VAT TRY 480.53; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 3066.17; stamp TRY 613.23",
       "rights": [
         "patent"
       ],
@@ -216,13 +216,13 @@
       "year": null
     },
     {
-      "amount": "3190",
+      "amount": "4070.00",
       "category": "grant",
       "code": "tr-pat-01.01.17",
       "condition": null,
       "currency": "TRY",
       "label": "Patent Belgesi Onayl\u0131 Sureti D\u00fczenleme \u00dccreti",
-      "notes": "base TRY 461; VAT TRY 92.2; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 582.83; stamp TRY 116.57",
       "rights": [
         "patent"
       ],
@@ -231,13 +231,13 @@
       "year": null
     },
     {
-      "amount": "150",
+      "amount": "190.00",
       "category": "other",
       "code": "tr-pat-01.01.18",
       "condition": null,
       "currency": "TRY",
-      "label": "Patent Dosyas\u0131 Yerinde \u0130nceleme \u00dccreti",
-      "notes": "base TRY 125; VAT TRY 25",
+      "label": "Patent dosyalar\u0131n\u0131n \u00fc\u00e7\u00fcnc\u00fc ki\u015filerce incelenmesi \u00fccreti (her dosya i\u00e7in)",
+      "notes": "VAT TRY 158.33; stamp TRY 31.67",
       "rights": [
         "patent"
       ],
@@ -246,13 +246,13 @@
       "year": null
     },
     {
-      "amount": "430",
+      "amount": "540.00",
       "category": "filing",
       "code": "tr-pat-01.01.19",
       "condition": null,
       "currency": "TRY",
       "label": "Patent Ba\u015fvurusunun Faydal\u0131 Model Ba\u015fvurusuna De\u011fi\u015ftirilmesi Talebi \u00dccreti",
-      "notes": "base TRY 358.33; VAT TRY 71.67",
+      "notes": "VAT TRY 450.00; stamp TRY 90.00",
       "rights": [
         "patent"
       ],
@@ -291,13 +291,13 @@
       "year": null
     },
     {
-      "amount": "3800",
+      "amount": "4850.00",
       "category": "renewal",
       "code": "tr-pat-01.01.23",
       "condition": null,
       "currency": "TRY",
       "label": "3.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 969.33; VAT TRY 193.87; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 1232.83; stamp TRY 246.57",
       "rights": [
         "patent"
       ],
@@ -306,13 +306,13 @@
       "year": 3
     },
     {
-      "amount": "4280",
+      "amount": "5470.00",
       "category": "renewal",
       "code": "tr-pat-01.01.24",
       "condition": null,
       "currency": "TRY",
       "label": "4.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 1369.33; VAT TRY 273.87; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 1749.50; stamp TRY 349.90",
       "rights": [
         "patent"
       ],
@@ -321,13 +321,13 @@
       "year": 4
     },
     {
-      "amount": "5720",
+      "amount": "7310.00",
       "category": "renewal",
       "code": "tr-pat-01.01.25",
       "condition": null,
       "currency": "TRY",
       "label": "5.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 2569.33; VAT TRY 513.87; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 3282.83; stamp TRY 656.57",
       "rights": [
         "patent"
       ],
@@ -336,13 +336,13 @@
       "year": 5
     },
     {
-      "amount": "7040",
+      "amount": "8990.00",
       "category": "renewal",
       "code": "tr-pat-01.01.26",
       "condition": null,
       "currency": "TRY",
       "label": "6.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 3669.33; VAT TRY 733.87; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 4682.83; stamp TRY 936.57",
       "rights": [
         "patent"
       ],
@@ -351,13 +351,13 @@
       "year": 6
     },
     {
-      "amount": "7730",
+      "amount": "9880.00",
       "category": "renewal",
       "code": "tr-pat-01.01.27",
       "condition": null,
       "currency": "TRY",
       "label": "7.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 4244.33; VAT TRY 848.87; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 5424.50; stamp TRY 1084.90",
       "rights": [
         "patent"
       ],
@@ -366,13 +366,13 @@
       "year": 7
     },
     {
-      "amount": "8530",
+      "amount": "10900.00",
       "category": "renewal",
       "code": "tr-pat-01.01.28",
       "condition": null,
       "currency": "TRY",
       "label": "8.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 4911; VAT TRY 982.2; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 6274.50; stamp TRY 1254.90",
       "rights": [
         "patent"
       ],
@@ -381,13 +381,13 @@
       "year": 8
     },
     {
-      "amount": "9220",
+      "amount": "11780.00",
       "category": "renewal",
       "code": "tr-pat-01.01.29",
       "condition": null,
       "currency": "TRY",
       "label": "9.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 5486; VAT TRY 1097.2; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 7007.83; stamp TRY 1401.57",
       "rights": [
         "patent"
       ],
@@ -396,13 +396,13 @@
       "year": 9
     },
     {
-      "amount": "10000",
+      "amount": "12780.00",
       "category": "renewal",
       "code": "tr-pat-01.01.30",
       "condition": null,
       "currency": "TRY",
       "label": "10.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 6136; VAT TRY 1227.2; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 7841.17; stamp TRY 1568.23",
       "rights": [
         "patent"
       ],
@@ -411,13 +411,13 @@
       "year": 10
     },
     {
-      "amount": "11230",
+      "amount": "14350.00",
       "category": "renewal",
       "code": "tr-pat-01.01.31",
       "condition": null,
       "currency": "TRY",
       "label": "11.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 7161; VAT TRY 1432.2; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 9149.50; stamp TRY 1829.90",
       "rights": [
         "patent"
       ],
@@ -426,13 +426,13 @@
       "year": 11
     },
     {
-      "amount": "12910",
+      "amount": "16500.00",
       "category": "renewal",
       "code": "tr-pat-01.01.32",
       "condition": null,
       "currency": "TRY",
       "label": "12.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 8561; VAT TRY 1712.2; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 10941.17; stamp TRY 2188.23",
       "rights": [
         "patent"
       ],
@@ -441,13 +441,13 @@
       "year": 12
     },
     {
-      "amount": "14750",
+      "amount": "18850.00",
       "category": "renewal",
       "code": "tr-pat-01.01.33",
       "condition": null,
       "currency": "TRY",
       "label": "13.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 10094.33; VAT TRY 2018.87; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 12899.50; stamp TRY 2579.90",
       "rights": [
         "patent"
       ],
@@ -456,13 +456,13 @@
       "year": 13
     },
     {
-      "amount": "16580",
+      "amount": "21190.00",
       "category": "renewal",
       "code": "tr-pat-01.01.34",
       "condition": null,
       "currency": "TRY",
       "label": "14.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 11619.33; VAT TRY 2323.87; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 14849.50; stamp TRY 2969.90",
       "rights": [
         "patent"
       ],
@@ -471,13 +471,13 @@
       "year": 14
     },
     {
-      "amount": "18940",
+      "amount": "24210.00",
       "category": "renewal",
       "code": "tr-pat-01.01.35",
       "condition": null,
       "currency": "TRY",
       "label": "15.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 13586; VAT TRY 2717.2; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 17366.17; stamp TRY 3473.23",
       "rights": [
         "patent"
       ],
@@ -486,13 +486,13 @@
       "year": 15
     },
     {
-      "amount": "20620",
+      "amount": "26350.00",
       "category": "renewal",
       "code": "tr-pat-01.01.36",
       "condition": null,
       "currency": "TRY",
       "label": "16.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 14986; VAT TRY 2997.2; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 19149.50; stamp TRY 3829.90",
       "rights": [
         "patent"
       ],
@@ -501,13 +501,13 @@
       "year": 16
     },
     {
-      "amount": "22800",
+      "amount": "29140.00",
       "category": "renewal",
       "code": "tr-pat-01.01.37",
       "condition": null,
       "currency": "TRY",
       "label": "17.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 16802.67; VAT TRY 3360.53; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 21474.50; stamp TRY 4294.90",
       "rights": [
         "patent"
       ],
@@ -516,13 +516,13 @@
       "year": 17
     },
     {
-      "amount": "24320",
+      "amount": "31080.00",
       "category": "renewal",
       "code": "tr-pat-01.01.38",
       "condition": null,
       "currency": "TRY",
       "label": "18.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 18069.33; VAT TRY 3613.87; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 23091.17; stamp TRY 4618.23",
       "rights": [
         "patent"
       ],
@@ -531,13 +531,13 @@
       "year": 18
     },
     {
-      "amount": "25600",
+      "amount": "32720.00",
       "category": "renewal",
       "code": "tr-pat-01.01.39",
       "condition": null,
       "currency": "TRY",
       "label": "19.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 19136; VAT TRY 3827.2; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 24457.83; stamp TRY 4891.57",
       "rights": [
         "patent"
       ],
@@ -546,13 +546,13 @@
       "year": 19
     },
     {
-      "amount": "26650",
+      "amount": "34060.00",
       "category": "renewal",
       "code": "tr-pat-01.01.40",
       "condition": null,
       "currency": "TRY",
       "label": "20.Y\u0131l Sicil Kay\u0131t \u00dccreti",
-      "notes": "base TRY 20011; VAT TRY 4002.2; stamp TRY 2636.8",
+      "notes": "base TRY 3370.60; VAT TRY 25574.50; stamp TRY 5114.90",
       "rights": [
         "patent"
       ],
@@ -561,13 +561,13 @@
       "year": 20
     },
     {
-      "amount": "16890",
+      "amount": "21590.00",
       "category": "filing",
       "code": "tr-pat-01.01.41",
       "condition": null,
       "currency": "TRY",
       "label": "Patent \u0130\u015fbirli\u011fi Antla\u015fmas\u0131 Kapsam\u0131nda Ulusal A\u015famaya Giren Ba\u015fvurunun \u00dccreti",
-      "notes": "base TRY 14075; VAT TRY 2815",
+      "notes": "VAT TRY 17991.67; stamp TRY 3598.33",
       "rights": [
         "patent"
       ],
@@ -576,13 +576,13 @@
       "year": null
     },
     {
-      "amount": "8550",
+      "amount": "10920.00",
       "category": "extension",
       "code": "tr-pat-01.01.42",
       "condition": null,
       "currency": "TRY",
       "label": "Patent \u0130\u015fbirli\u011fi Antla\u015fmas\u0131 Kapsam\u0131nda Ulusal A\u015famaya Giren Ba\u015fvurunun Yap\u0131lmas\u0131 \u0130\u00e7in Ek S\u00fcre \u00dccreti",
-      "notes": "base TRY 7125; VAT TRY 1425",
+      "notes": "VAT TRY 9100.00; stamp TRY 1820.00",
       "rights": [
         "patent"
       ],
@@ -591,13 +591,13 @@
       "year": null
     },
     {
-      "amount": "16180",
+      "amount": "20680.00",
       "category": "publication",
       "code": "tr-pat-01.01.44",
       "condition": null,
       "currency": "TRY",
       "label": "Avrupa Patenti Ba\u015fvurusu \u0130stemlerinin Yay\u0131m \u00dccreti",
-      "notes": "base TRY 13483.33; VAT TRY 2696.67",
+      "notes": "VAT TRY 17233.33; stamp TRY 3446.67",
       "rights": [
         "patent"
       ],
@@ -606,13 +606,13 @@
       "year": null
     },
     {
-      "amount": "25930",
+      "amount": "33140.00",
       "category": "publication",
       "code": "tr-pat-01.01.45",
       "condition": null,
       "currency": "TRY",
       "label": "Avrupa Patenti Fasik\u00fcl Yay\u0131m \u00dccreti",
-      "notes": "base TRY 21608.33; VAT TRY 4321.67",
+      "notes": "VAT TRY 27616.67; stamp TRY 5523.33",
       "rights": [
         "patent"
       ],
@@ -621,13 +621,13 @@
       "year": null
     },
     {
-      "amount": "14660",
+      "amount": "18730.00",
       "category": "extension",
       "code": "tr-pat-01.01.46",
       "condition": null,
       "currency": "TRY",
       "label": "Avrupa Patenti Fasik\u00fcl\u00fc T\u00fcrk\u00e7e \u00c7evirisi \u0130\u00e7in Ek S\u00fcre \u00dccreti",
-      "notes": "base TRY 12216.67; VAT TRY 2443.33",
+      "notes": "VAT TRY 15608.33; stamp TRY 3121.67",
       "rights": [
         "patent"
       ],
@@ -636,13 +636,13 @@
       "year": null
     },
     {
-      "amount": "29070",
+      "amount": "37160.00",
       "category": "extension",
       "code": "tr-pat-01.01.47",
       "condition": null,
       "currency": "TRY",
       "label": "Patent \u0130\u015fbirli\u011fi Antla\u015fmas\u0131 Kapsam\u0131nda Ba\u015fvuru Yapma Hakk\u0131n\u0131n Tesisi \u0130\u00e7in Verilen Ek S\u00fcre \u00dccreti (33 Aydan Sonra Ulusal Safhaya Giren Ba\u015fvurular \u0130\u00e7in)",
-      "notes": "base TRY 24225; VAT TRY 4845",
+      "notes": "VAT TRY 30966.67; stamp TRY 6193.33",
       "rights": [
         "patent"
       ],
@@ -651,13 +651,13 @@
       "year": null
     },
     {
-      "amount": "2530",
+      "amount": "3230.00",
       "category": "search",
       "code": "tr-pat-01.01.48",
       "condition": null,
       "currency": "TRY",
-      "label": "Ara\u015ft\u0131rma Raporu D\u00fczenlenmesi \u00dccreti (Ger\u00e7ek Ki\u015filer \u0130\u00e7in 10, \u00dcniversiteler \u0130\u00e7in 100 Ba\u015fvuruya Kadar)",
-      "notes": "base TRY 2108.33; VAT TRY 421.67",
+      "label": "Ara\u015ft\u0131rma Raporu D\u00fczenlenmesi \u00dccreti (Ger\u00e7ek Ki\u015filer \u0130\u00e7in 10, \u00dcniversiteler \u0130\u00e7in 100 Ba\u015fvuruya Kadar)(01.01.70 say\u0131l\u0131 sat\u0131r haricindeki ba\u015fvurular i\u00e7in)",
+      "notes": "VAT TRY 2691.67; stamp TRY 538.33",
       "rights": [
         "patent"
       ],
@@ -666,13 +666,13 @@
       "year": null
     },
     {
-      "amount": "5180",
+      "amount": "6620.00",
       "category": "search",
       "code": "tr-pat-01.01.49",
       "condition": null,
       "currency": "TRY",
-      "label": "Ara\u015ft\u0131rma Raporu D\u00fczenlenmesi \u00dccreti (1.01.48 Say\u0131l\u0131 Sat\u0131r Haricindeki Ba\u015fvurular \u0130\u00e7in)",
-      "notes": "base TRY 4316.67; VAT TRY 863.33",
+      "label": "Ara\u015ft\u0131rma Raporu D\u00fczenlenmesi \u00dccreti (01.01.48 ve 01.01.68 say\u0131l\u0131 sat\u0131rlar haricindeki ba\u015fvurular i\u00e7in)",
+      "notes": "VAT TRY 5516.67; stamp TRY 1103.33",
       "rights": [
         "patent"
       ],
@@ -681,13 +681,13 @@
       "year": null
     },
     {
-      "amount": "2530",
+      "amount": "3230.00",
       "category": "other",
       "code": "tr-pat-01.01.50",
       "condition": null,
       "currency": "TRY",
-      "label": "\u0130nceleme Raporu D\u00fczenlenmesi \u00dccreti (Ger\u00e7ek Ki\u015filer \u0130\u00e7in 10, \u00dcniversiteler \u0130\u00e7in 100 Ba\u015fvuruya Kadar)",
-      "notes": "base TRY 2108.33; VAT TRY 421.67",
+      "label": "\u0130nceleme Raporu D\u00fczenlenmesi \u00dccreti (Ger\u00e7ek Ki\u015filer \u0130\u00e7in 10, \u00dcniversiteler \u0130\u00e7in 100 Ba\u015fvuruya Kadar) (01.01.71 say\u0131l\u0131 sat\u0131r haricindeki ba\u015fvurular i\u00e7in)",
+      "notes": "VAT TRY 2691.67; stamp TRY 538.33",
       "rights": [
         "patent"
       ],
@@ -696,13 +696,13 @@
       "year": null
     },
     {
-      "amount": "5180",
+      "amount": "6620.00",
       "category": "other",
       "code": "tr-pat-01.01.51",
       "condition": null,
       "currency": "TRY",
-      "label": "\u0130nceleme Raporu D\u00fczenlenmesi \u00dccreti (1.01.50 Say\u0131l\u0131 Sat\u0131r Haricindeki Ba\u015fvurular \u0130\u00e7in)",
-      "notes": "base TRY 4316.67; VAT TRY 863.33",
+      "label": "\u0130nceleme Raporu D\u00fczenlenmesi \u00dccreti (01.01.50 ve 01.01.69 say\u0131l\u0131 sat\u0131rlar haricindeki ba\u015fvurular i\u00e7in)",
+      "notes": "VAT TRY 5516.67; stamp TRY 1103.33",
       "rights": [
         "patent"
       ],
@@ -711,13 +711,13 @@
       "year": null
     },
     {
-      "amount": "2530",
+      "amount": "3230.00",
       "category": "other",
       "code": "tr-pat-01.01.54",
       "condition": null,
       "currency": "TRY",
       "label": "2. ve 3. \u0130nceleme Raporu D\u00fczenlenmesi \u00dccreti",
-      "notes": "base TRY 2108.33; VAT TRY 421.67",
+      "notes": "VAT TRY 2691.67; stamp TRY 538.33",
       "rights": [
         "patent"
       ],
@@ -726,13 +726,13 @@
       "year": null
     },
     {
-      "amount": "3130",
+      "amount": "4000.00",
       "category": "filing",
       "code": "tr-pat-01.01.56",
       "condition": null,
       "currency": "TRY",
       "label": "Faydal\u0131 Model Ba\u015fvurusunun Patent Ba\u015fvurusuna D\u00f6n\u00fc\u015ft\u00fcr\u00fclmesi Talebi i\u00e7in Ara\u015ft\u0131rma \u00dccreti",
-      "notes": "base TRY 2608.33; VAT TRY 521.67",
+      "notes": "VAT TRY 3333.33; stamp TRY 666.67",
       "rights": [
         "patent"
       ],
@@ -741,13 +741,13 @@
       "year": null
     },
     {
-      "amount": "16660",
+      "amount": "21290.00",
       "category": "other",
       "code": "tr-pat-01.01.57",
       "condition": null,
       "currency": "TRY",
       "label": "Haklar\u0131n Yeniden Tesisi \u00dccreti",
-      "notes": "base TRY 13883.33; VAT TRY 2776.67",
+      "notes": "VAT TRY 17741.67; stamp TRY 3548.33",
       "rights": [
         "patent"
       ],
@@ -756,13 +756,13 @@
       "year": null
     },
     {
-      "amount": "4190",
+      "amount": "5350.00",
       "category": "other",
       "code": "tr-pat-01.01.58",
       "condition": null,
       "currency": "TRY",
       "label": "\u0130\u015flemlerin Devam Ettirilmesi \u00dccreti",
-      "notes": "base TRY 3491.67; VAT TRY 698.33",
+      "notes": "VAT TRY 4458.33; stamp TRY 891.67",
       "rights": [
         "patent"
       ],
@@ -786,13 +786,13 @@
       "year": null
     },
     {
-      "amount": "320",
+      "amount": "400.00",
       "category": "filing",
       "code": "tr-pat-01.01.60",
       "condition": null,
       "currency": "TRY",
       "label": "Yay\u0131mlanm\u0131\u015f Patent Ba\u015fvurular\u0131 veya Patentler i\u00e7in Sicil Sureti \u00dccreti",
-      "notes": "base TRY 266.67; VAT TRY 53.33",
+      "notes": "VAT TRY 333.33; stamp TRY 66.67",
       "rights": [
         "patent"
       ],
@@ -801,13 +801,13 @@
       "year": null
     },
     {
-      "amount": "10400",
+      "amount": "13290.00",
       "category": "search",
       "code": "tr-pat-01.01.64",
       "condition": null,
       "currency": "TRY",
-      "label": "Acil Ara\u015ft\u0131rma Raporu D\u00fczenleme \u00dccreti (01.01.65 say\u0131l\u0131 sat\u0131r haricindeki ba\u015fvurular i\u00e7in)",
-      "notes": "base TRY 8666.67; VAT TRY 1733.33",
+      "label": "Acil Ara\u015ft\u0131rma Raporu D\u00fczenleme \u00dccreti (01.01.65 ve 01.01.66 say\u0131l\u0131 sat\u0131r haricindeki ba\u015fvurular i\u00e7in)",
+      "notes": "VAT TRY 11075.00; stamp TRY 2215.00",
       "rights": [
         "patent"
       ],
@@ -816,13 +816,103 @@
       "year": null
     },
     {
-      "amount": "7280",
+      "amount": "9300.00",
       "category": "search",
       "code": "tr-pat-01.01.65",
       "condition": null,
       "currency": "TRY",
       "label": "Acil Ara\u015ft\u0131rma Raporu D\u00fczenleme \u00dccreti (Teknogiri\u015fim Rozetine Sahip T\u00fczel Ki\u015fi Ba\u015fvurular\u0131)",
-      "notes": "base TRY 6066.67; VAT TRY 1213.33",
+      "notes": "VAT TRY 7750.00; stamp TRY 1550.00",
+      "rights": [
+        "patent"
+      ],
+      "source_url": "https://www.turkpatent.gov.tr/patent-islem-ucretleri",
+      "tier": "none",
+      "year": null
+    },
+    {
+      "amount": "6640.00",
+      "category": "search",
+      "code": "tr-pat-01.01.66",
+      "condition": null,
+      "currency": "TRY",
+      "label": "Acil Ara\u015ft\u0131rma Raporu D\u00fczenleme \u00dccreti (Yapay zeka alan\u0131ndaki G06N IPC s\u0131n\u0131f\u0131nda yer alan ba\u015fvurular i\u00e7in)",
+      "notes": "VAT TRY 5533.33; stamp TRY 1106.67",
+      "rights": [
+        "patent"
+      ],
+      "source_url": "https://www.turkpatent.gov.tr/patent-islem-ucretleri",
+      "tier": "none",
+      "year": null
+    },
+    {
+      "amount": "700.00",
+      "category": "filing",
+      "code": "tr-pat-01.01.67",
+      "condition": null,
+      "currency": "TRY",
+      "label": "Patent Ba\u015fvuru \u00dccreti (KOB\u0130 \u0130\u015fletme s\u0131n\u0131f\u0131 ve KOB\u0130 Vasf\u0131 Belgesine sahip t\u00fczel ki\u015filerin ilk ba\u015fvurular\u0131)",
+      "notes": "base TRY 667.60; VAT TRY 27.00; stamp TRY 5.40",
+      "rights": [
+        "patent"
+      ],
+      "source_url": "https://www.turkpatent.gov.tr/patent-islem-ucretleri",
+      "tier": "none",
+      "year": null
+    },
+    {
+      "amount": "1650.00",
+      "category": "search",
+      "code": "tr-pat-01.01.68",
+      "condition": null,
+      "currency": "TRY",
+      "label": "Ara\u015ft\u0131rma Raporu D\u00fczenlenmesi \u00dccreti (KOB\u0130 \u0130\u015fletme s\u0131n\u0131f\u0131 ve KOB\u0130 Vasf\u0131 Belgesine sahip t\u00fczel ki\u015filerin ilk ba\u015fvurular\u0131)",
+      "notes": "VAT TRY 1375.00; stamp TRY 275.00",
+      "rights": [
+        "patent"
+      ],
+      "source_url": "https://www.turkpatent.gov.tr/patent-islem-ucretleri",
+      "tier": "none",
+      "year": null
+    },
+    {
+      "amount": "1650.00",
+      "category": "other",
+      "code": "tr-pat-01.01.69",
+      "condition": null,
+      "currency": "TRY",
+      "label": "\u0130nceleme Raporu D\u00fczenlenmesi \u00dccreti (KOB\u0130 \u0130\u015fletme s\u0131n\u0131f\u0131 ve KOB\u0130 Vasf\u0131 Belgesine sahip t\u00fczel ki\u015filerin ilk ba\u015fvurular\u0131)",
+      "notes": "VAT TRY 1375.00; stamp TRY 275.00",
+      "rights": [
+        "patent"
+      ],
+      "source_url": "https://www.turkpatent.gov.tr/patent-islem-ucretleri",
+      "tier": "none",
+      "year": null
+    },
+    {
+      "amount": "810.00",
+      "category": "search",
+      "code": "tr-pat-01.01.70",
+      "condition": null,
+      "currency": "TRY",
+      "label": "Ara\u015ft\u0131rma Raporu D\u00fczenlenmesi \u00dccreti (KOB\u0130 \u0130\u015fletme s\u0131n\u0131f\u0131 ve KOB\u0130 Vasf\u0131 Belgesine sahip ger\u00e7ek ki\u015filerin ilk ba\u015fvurular\u0131)",
+      "notes": "VAT TRY 675.00; stamp TRY 135.00",
+      "rights": [
+        "patent"
+      ],
+      "source_url": "https://www.turkpatent.gov.tr/patent-islem-ucretleri",
+      "tier": "none",
+      "year": null
+    },
+    {
+      "amount": "810.00",
+      "category": "other",
+      "code": "tr-pat-01.01.71",
+      "condition": null,
+      "currency": "TRY",
+      "label": "\u0130nceleme Raporu D\u00fczenlenmesi \u00dccreti (KOB\u0130 \u0130\u015fletme s\u0131n\u0131f\u0131 ve KOB\u0130 Vasf\u0131 Belgesine sahip ger\u00e7ek ki\u015filerin ilk ba\u015fvurular\u0131)",
+      "notes": "VAT TRY 675.00; stamp TRY 135.00",
       "rights": [
         "patent"
       ],
@@ -845,7 +935,7 @@
   "refresh_attempted_at": null,
   "refresh_error": null,
   "refresh_outcome": "not_requested",
-  "retrieved_at": "2026-10-14",
+  "retrieved_at": "2027-01-02",
   "right": "patent",
   "schedule_status": "unknown",
   "source_checked_at": null,

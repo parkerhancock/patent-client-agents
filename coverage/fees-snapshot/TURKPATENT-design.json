@@ -6,7 +6,7 @@
   "effective_date": "2026-01-01",
   "fees": [
     {
-      "amount": "2070.00",
+      "amount": "2640.00",
       "category": "filing",
       "code": "tr-des-04.01.01",
       "condition": null,
@@ -21,13 +21,13 @@
       "year": null
     },
     {
-      "amount": "1674.90",
+      "amount": "970.00",
       "category": "filing",
-      "code": "tr-des-04.01.02-d2",
+      "code": "tr-des-04.01.02",
       "condition": null,
       "currency": "TRY",
-      "label": "\u0130lave Her Tasar\u0131m \u0130\u00e7in Tasar\u0131m Tescil Ba\u015fvuru \u00dccreti (designs 2)",
-      "notes": "Ba\u015fvurudaki 2. tasar\u0131m i\u00e7in tasar\u0131m ba\u015fvuru \u00fccreti: 1674,90TLBa\u015fvurudaki 3. 4. ve 5. her bir tasar\u0131m i\u00e7in tasar\u0131m ba\u015fvuru \u00fccreti: 318,70 TLBa\u015fvurudaki 6. ve fazlas\u0131 her bir tasar\u0131m i\u00e7in tasar\u0131m ba\u015fvuru \u00fccreti: 760,00 TL",
+      "label": "\u0130lave Her Tasar\u0131m \u0130\u00e7in Tasar\u0131m Tescil Ba\u015fvuru \u00dccreti",
+      "notes": null,
       "rights": [
         "design"
       ],
@@ -36,37 +36,7 @@
       "year": null
     },
     {
-      "amount": "318.70",
-      "category": "filing",
-      "code": "tr-des-04.01.02-d3to5",
-      "condition": null,
-      "currency": "TRY",
-      "label": "\u0130lave Her Tasar\u0131m \u0130\u00e7in Tasar\u0131m Tescil Ba\u015fvuru \u00dccreti (designs 3-5)",
-      "notes": "Ba\u015fvurudaki 2. tasar\u0131m i\u00e7in tasar\u0131m ba\u015fvuru \u00fccreti: 1674,90TLBa\u015fvurudaki 3. 4. ve 5. her bir tasar\u0131m i\u00e7in tasar\u0131m ba\u015fvuru \u00fccreti: 318,70 TLBa\u015fvurudaki 6. ve fazlas\u0131 her bir tasar\u0131m i\u00e7in tasar\u0131m ba\u015fvuru \u00fccreti: 760,00 TL",
-      "rights": [
-        "design"
-      ],
-      "source_url": "https://www.turkpatent.gov.tr/tasarim-islem-ucretleri",
-      "tier": "none",
-      "year": null
-    },
-    {
-      "amount": "760.00",
-      "category": "filing",
-      "code": "tr-des-04.01.02-d6plus",
-      "condition": null,
-      "currency": "TRY",
-      "label": "\u0130lave Her Tasar\u0131m \u0130\u00e7in Tasar\u0131m Tescil Ba\u015fvuru \u00dccreti (designs 6+)",
-      "notes": "Ba\u015fvurudaki 2. tasar\u0131m i\u00e7in tasar\u0131m ba\u015fvuru \u00fccreti: 1674,90TLBa\u015fvurudaki 3. 4. ve 5. her bir tasar\u0131m i\u00e7in tasar\u0131m ba\u015fvuru \u00fccreti: 318,70 TLBa\u015fvurudaki 6. ve fazlas\u0131 her bir tasar\u0131m i\u00e7in tasar\u0131m ba\u015fvuru \u00fccreti: 760,00 TL",
-      "rights": [
-        "design"
-      ],
-      "source_url": "https://www.turkpatent.gov.tr/tasarim-islem-ucretleri",
-      "tier": "none",
-      "year": null
-    },
-    {
-      "amount": "280.00",
+      "amount": "350.00",
       "category": "publication",
       "code": "tr-des-04.01.03",
       "condition": null,
@@ -81,7 +51,7 @@
       "year": null
     },
     {
-      "amount": "280.00",
+      "amount": "350.00",
       "category": "deferment",
       "code": "tr-des-04.01.04",
       "condition": null,
@@ -96,7 +66,7 @@
       "year": null
     },
     {
-      "amount": "6340.00",
+      "amount": "8100.00",
       "category": "renewal",
       "code": "tr-des-04.01.05",
       "condition": null,
@@ -111,7 +81,7 @@
       "year": 10
     },
     {
-      "amount": "520.00",
+      "amount": "660.00",
       "category": "renewal",
       "code": "tr-des-04.01.06",
       "condition": null,
@@ -126,7 +96,7 @@
       "year": 10
     },
     {
-      "amount": "11120.00",
+      "amount": "14210.00",
       "category": "renewal",
       "code": "tr-des-04.01.07",
       "condition": null,
@@ -141,7 +111,7 @@
       "year": 10
     },
     {
-      "amount": "940.00",
+      "amount": "1200.00",
       "category": "renewal",
       "code": "tr-des-04.01.08",
       "condition": null,
@@ -156,7 +126,7 @@
       "year": 10
     },
     {
-      "amount": "5520.00",
+      "amount": "7050.00",
       "category": "transfer",
       "code": "tr-des-04.01.09",
       "condition": null,
@@ -171,7 +141,7 @@
       "year": null
     },
     {
-      "amount": "8540.00",
+      "amount": "10910.00",
       "category": "renewal",
       "code": "tr-des-04.01.10",
       "condition": null,
@@ -186,7 +156,7 @@
       "year": 10
     },
     {
-      "amount": "5180.00",
+      "amount": "6620.00",
       "category": "transfer",
       "code": "tr-des-04.01.11",
       "condition": null,
@@ -201,7 +171,7 @@
       "year": null
     },
     {
-      "amount": "4760.00",
+      "amount": "6080.00",
       "category": "publication",
       "code": "tr-des-04.01.12",
       "condition": null,
@@ -216,7 +186,7 @@
       "year": null
     },
     {
-      "amount": "5470.00",
+      "amount": "6990.00",
       "category": "transfer",
       "code": "tr-des-04.01.14",
       "condition": null,
@@ -231,7 +201,7 @@
       "year": null
     },
     {
-      "amount": "3420.00",
+      "amount": "4370.00",
       "category": "other",
       "code": "tr-des-04.01.15",
       "condition": null,
@@ -246,7 +216,7 @@
       "year": null
     },
     {
-      "amount": "2090.00",
+      "amount": "2670.00",
       "category": "other",
       "code": "tr-des-04.01.16",
       "condition": null,
@@ -261,7 +231,7 @@
       "year": null
     },
     {
-      "amount": "3330.00",
+      "amount": "4250.00",
       "category": "other",
       "code": "tr-des-04.01.17",
       "condition": null,
@@ -290,7 +260,7 @@
   "refresh_attempted_at": null,
   "refresh_error": null,
   "refresh_outcome": "not_requested",
-  "retrieved_at": "2026-10-14",
+  "retrieved_at": "2027-01-02",
   "right": "design",
   "schedule_status": "unknown",
   "source_checked_at": null,

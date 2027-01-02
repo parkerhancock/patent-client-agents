@@ -1,7 +1,7 @@
 {
-  "bytes_retrieved_at": "2026-10-14T02:23:15.996629Z",
+  "bytes_retrieved_at": "2027-01-02T08:56:05.777588Z",
   "cache_state": "fresh",
-  "content_sha256": "fb7c1d1dea5810114ccf2b958f0759ee08be7f6f5b76b5b9b7c90e9fb36e1d74",
+  "content_sha256": "341834524d4554a0aeeb07ff293bb172f4110477a2897ae6026c730ff6cd95df",
   "currency": "USD",
   "effective_date": "2025-01-19",
   "fees": [
@@ -6471,7 +6471,7 @@
       "year": null
     },
     {
-      "amount": "2237.00",
+      "amount": "2110.00",
       "category": "filing",
       "code": "1704",
       "condition": null,
@@ -6486,7 +6486,7 @@
       "year": null
     },
     {
-      "amount": "2237.00",
+      "amount": "2110.00",
       "category": "filing",
       "code": "1704",
       "condition": null,
@@ -6501,7 +6501,7 @@
       "year": null
     },
     {
-      "amount": "2237.00",
+      "amount": "2110.00",
       "category": "filing",
       "code": "1704",
       "condition": null,
@@ -6516,7 +6516,7 @@
       "year": null
     },
     {
-      "amount": "783.00",
+      "amount": "867.00",
       "category": "filing",
       "code": "1709",
       "condition": null,
@@ -6531,7 +6531,7 @@
       "year": null
     },
     {
-      "amount": "783.00",
+      "amount": "867.00",
       "category": "filing",
       "code": "1709",
       "condition": null,
@@ -6546,7 +6546,7 @@
       "year": null
     },
     {
-      "amount": "783.00",
+      "amount": "867.00",
       "category": "filing",
       "code": "1709",
       "condition": null,
@@ -6606,7 +6606,7 @@
       "year": null
     },
     {
-      "amount": "1446.00",
+      "amount": "1365.00",
       "category": "filing",
       "code": "1715",
       "condition": null,
@@ -6621,7 +6621,7 @@
       "year": null
     },
     {
-      "amount": "1446.00",
+      "amount": "1365.00",
       "category": "filing",
       "code": "1715",
       "condition": null,
@@ -6636,7 +6636,7 @@
       "year": null
     },
     {
-      "amount": "1446.00",
+      "amount": "1365.00",
       "category": "filing",
       "code": "1715",
       "condition": null,
@@ -7655,11 +7655,11 @@
   "refresh_attempted_at": null,
   "refresh_error": null,
   "refresh_outcome": "succeeded",
-  "retrieved_at": "2026-10-14",
+  "retrieved_at": "2027-01-02",
   "right": "patent",
   "schedule_status": "effective",
-  "source_checked_at": "2026-10-14T02:23:15.996629Z",
-  "source_revision_date": "2026-08-14",
+  "source_checked_at": "2027-01-02T08:56:05.777588Z",
+  "source_revision_date": "2027-01-01",
   "source_url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
   "statutory_basis": "37 CFR Part 1 (patents); 37 CFR Part 2 (trademarks); 35 USC \u00a7\u00a7 41, 376"
 }
