@@ -1156,21 +1156,6 @@
       "year": null
     },
     {
-      "amount": "100",
-      "category": "other",
-      "code": "sg-pat-na-application-for-information-on-correspon",
-      "condition": null,
-      "currency": "SGD",
-      "label": "NA: Application for Information on Corresponding Applications for Patent",
-      "notes": null,
-      "rights": [
-        "patent"
-      ],
-      "source_url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
-      "tier": "none",
-      "year": null
-    },
-    {
       "amount": "500",
       "category": "cancellation",
       "code": "sg-pat-pf35-application-for-revocation-of-patent",
@@ -1980,7 +1965,7 @@
   "refresh_attempted_at": null,
   "refresh_error": null,
   "refresh_outcome": "not_requested",
-  "retrieved_at": "2026-10-14",
+  "retrieved_at": "2027-01-02",
   "right": "patent",
   "schedule_status": "unknown",
   "source_checked_at": null,
